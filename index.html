@@ -279,24 +279,48 @@
         </div>
     </section>
 
-    <section id="contact" class="section-padding">
-        <div class="contact-layout">
-            <div class="contact-info">
-                <h2>Contact</h2>
-                <p>For inquiries regarding regulatory viewpoints, academic collaborations, or media requests, please use the official channel provided.</p>
-                <p><strong>Office Location:</strong><br>100 F Street, NE<br>Washington, DC 20549</p>
-            </div>
-            <div class="contact-form">
-                <form action="#" method="POST">
-                    <input type="text" placeholder="Full Name" required>
-                    <input type="email" placeholder="Email Address" required>
-                    <input type="text" placeholder="Organization">
-                    <textarea rows="5" placeholder="Nature of Inquiry"></textarea>
-                    <button type="submit">Send Message</button>
-                </form>
+  <section id="contact" class="section-padding">
+    <div class="contact-layout" style="display: flex; gap: 60px; max-width: 1100px; margin: 0 auto;">
+        
+        <!-- Contact Information -->
+        <div class="contact-info" style="flex: 1;">
+            <h2 style="font-size: 2.5rem; color: #0f172a; border-bottom: 2px solid #c5a059; display: inline-block; padding-bottom: 10px;">Inquiries</h2>
+            <p style="margin-top: 20px; color: #64748b; font-family: Arial, sans-serif;">
+                For speaking engagements, regulatory inquiries, or media requests regarding Commissioner Peirce's work, please use the secure form provided.
+            </p>
+            <div style="margin-top: 30px; font-family: Arial, sans-serif;">
+                <p><strong>Official Office:</strong><br>100 F Street, NE<br>Washington, DC 20549</p>
             </div>
         </div>
-    </section>
+
+        <!-- The Formspree Form -->
+        <div class="contact-form" style="flex: 1.5;">
+            <form action="https://formspree.io/f/xpqblnoj" method="POST">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <input type="text" name="name" placeholder="Full Name" required 
+                           style="width: 100%; padding: 15px; border: 1px solid #e2e8f0; background: #f8fafc;">
+                    
+                    <input type="email" name="email" placeholder="Email Address" required 
+                           style="width: 100%; padding: 15px; border: 1px solid #e2e8f0; background: #f8fafc;">
+                </div>
+
+                <input type="text" name="organization" placeholder="Organization/Affiliation" 
+                       style="width: 100%; padding: 15px; border: 1px solid #e2e8f0; background: #f8fafc; margin-top: 15px;">
+
+                <textarea name="message" rows="6" placeholder="Your Message or Inquiry" required 
+                          style="width: 100%; padding: 15px; border: 1px solid #e2e8f0; background: #f8fafc; margin-top: 15px; font-family: Arial, sans-serif;"></textarea>
+                
+                <!-- Anti-Spam / Honeypot (Optional but recommended) -->
+                <input type="text" name="_gotcha" style="display:none">
+
+                <button type="submit" style="margin-top: 20px; padding: 15px 50px; background: #0f172a; color: white; border: none; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; font-weight: bold; transition: background 0.3s;">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
 
     <footer>
         <p>&copy; 2026 The Office of Hester Peirce. This site is for public information and academic reference.</p>
