@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commissioner Hester M. Peirce | Financial Innovation & Regulatory Freedom</title>
+    <style>
+        :root {
+            --navy: #0f172a;
+            --gold: #c5a059;
+            --slate: #64748b;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Times New Roman', Times, serif; /* Dignified, authoritative */
+            margin: 0;
+            padding: 0;
+            color: var(--navy);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        p, input, textarea, button {
+            font-family: 'Arial', sans-serif; /* Modern sans-serif for readability */
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--navy);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--gold); }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 100px 10%;
+            background-color: var(--light);
+            gap: 60px;
+        }
+
+        .hero-img-container {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 2px;
+            filter: grayscale(20%);
+            box-shadow: 30px 30px 0px var(--navy);
+        }
+
+        .hero-content { flex: 1.5; }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .hero-content span {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-family: sans-serif;
+        }
+
+        /* Pillars Section */
+        .section-padding { padding: 100px 10%; }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .section-title .line {
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .pillar-card {
+            padding: 40px;
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .pillar-card:hover {
+            border-color: var(--gold);
+            background: var(--light);
+        }
+
+        .pillar-card h3 {
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        /* Quote Section */
+        .quote-banner {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 80px 15%;
+        }
+
+        .quote-banner blockquote {
+            font-size: 2rem;
+            margin: 0;
+            font-style: italic;
+        }
+
+        /* Contact Section */
+        .contact-layout {
+            display: flex;
+            gap: 60px;
+        }
+
+        .contact-info { flex: 1; }
+        .contact-form { flex: 1.5; }
+
+        form { display: grid; gap: 15px; }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--border);
+            background: var(--light);
+        }
+
+        button {
+            padding: 15px 50px;
+            background: var(--navy);
+            color: white;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            width: fit-content;
+        }
+
+        button:hover { background: var(--gold); }
+
+        footer {
+            background: #000;
+            color: #666;
+            padding: 60px 10%;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero, .contact-layout { flex-direction: column; text-align: center; }
+            .hero-image { margin-bottom: 40px; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">HESTER PEIRCE</a>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#speeches">Speeches</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-img-container">
+            <!-- Official SEC Photo -->
+            <img src="hpeirce.jpg" alt="Commissioner Hester Peirce" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <span>U.S. SEC Commissioner</span>
+            <h1>Principles Over Precedent.</h1>
+            <p style="font-size: 1.2rem; max-width: 600px;">
+                Dedicated to maintaining the integrity of American markets while fostering the innovation that defines the 21st-century economy.
+            </p>
+            <a href="#contact" style="color: var(--navy); text-decoration: underline; font-weight: bold;">Request for Engagement &rarr;</a>
+        </div>
+    </header>
+
+    <section id="pillars" class="section-padding">
+        <div class="section-title">
+            <h2>Regulatory Philosophy</h2>
+            <div class="line"></div>
+        </div>
+        <div class="pillars-grid">
+            <div class="pillar-card">
+                <h3>Digital Innovation</h3>
+                <p>Advocating for clear rules of the road for blockchain and digital assets. Proposer of the "Safe Harbor" framework to allow decentralization to flourish without fear of immediate enforcement.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>Capital Formation</h3>
+                <p>Reducing barriers for small businesses to access capital. Believing that a healthy economy depends on the ability of entrepreneurs to find investors without excessive red tape.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>Investor Freedom</h3>
+                <p>Protecting the right of individual investors to make their own financial choices, supported by full disclosure and market transparency rather than government paternalism.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="quote-banner">
+        <blockquote>"Government exists to set the rules of the game, not to play the game itself."</blockquote>
+    </div>
+
+    <section id="about" class="section-padding" style="background: var(--light);">
+        <div class="about-grid" style="display: flex; gap: 100px; align-items: center;">
+            <div style="flex: 1;">
+                <h2>About The Commissioner</h2>
+                <p>Hester M. Peirce was sworn in as a Commissioner of the U.S. Securities and Exchange Commission on January 11, 2018. Known for her analytical rigor and commitment to liberty-based regulation, she has become a global reference point for financial technology policy.</p>
+                <p>Before joining the Commission, Ms. Peirce conducted research on the regulation of financial markets at the Mercatus Center at George Mason University. She also served as counsel to the U.S. Senate Committee on Banking, Housing, and Urban Affairs.</p>
+            </div>
+            <div style="flex: 1; border-left: 2px solid var(--gold); padding-left: 40px;">
+                <h4 style="margin-top: 0;">Education</h4>
+                <p>B.A., Case Western Reserve University<br>J.D., Yale Law School</p>
+                <h4>Previous Roles</h4>
+                <p>• Mercatus Center Fellow<br>• Senate Banking Committee Counsel<br>• SEC Staff Attorney</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <h2>Contact</h2>
+                <p>For inquiries regarding regulatory viewpoints, academic collaborations, or media requests, please use the official channel provided.</p>
+                <p><strong>Office Location:</strong><br>100 F Street, NE<br>Washington, DC 20549</p>
+            </div>
+            <div class="contact-form">
+                <form action="#" method="POST">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Organization">
+                    <textarea rows="5" placeholder="Nature of Inquiry"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Office of Hester Peirce. This site is for public information and academic reference.</p>
+        <div style="margin-top: 20px;">
+            <a href="#" style="color: #444; margin: 0 10px;">Privacy Policy</a> | 
+            <a href="#" style="color: #444; margin: 0 10px;">Terms of Use</a> | 
+            <a href="#" style="color: #444; margin: 0 10px;">SEC Disclaimer</a>
+        </div>
+    </footer>
+
+</body>
+</html>
